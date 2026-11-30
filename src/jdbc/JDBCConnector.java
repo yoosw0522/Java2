@@ -1,15 +1,11 @@
 package jdbc;
 
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
+import java.sql.*;
 
 public class JDBCConnector {
     private static final String DRIVER_PATH = "oracle.jdbc.driver.OracleDriver";
-    private static final String URL = "jdbc:oracle:thin:@localhost:1521:xe";
-    private static final String USER_NAME = "c##ysw";
+    private static final String URL = "jdbc:oracle:thin:@localhost:1521/xe";
+    private static final String USER_NAME = "c##mkj";
     private static final String PASSWORD = "1234";
 
     private static Connection con;
@@ -18,7 +14,7 @@ public class JDBCConnector {
         try {
 //        1. JDBC Driver Memory Load
             Class.forName(DRIVER_PATH);
-            System.out.println("JDBC Driver 클래스를 메모리 로드 성공");
+            System.out.println("JDBC Driver 클래스 메모리 로드 성공");
 //        2. Connection
             con = DriverManager.getConnection(URL, USER_NAME, PASSWORD);
             System.out.println("Connection Done Successfully");
