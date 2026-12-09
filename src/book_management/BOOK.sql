@@ -1,0 +1,18 @@
+create table BOOK
+(
+    ISBN        VARCHAR2(30) not null
+        primary key,
+    NAME        VARCHAR2(50) not null,
+    AUTHOR      VARCHAR2(30),
+    PRICE       NUMBER default 0,
+    INVENTORY   NUMBER default 0,
+    CATEGORY_ID NUMBER
+        references CATEGORY,
+    PUBLISH_ID  NUMBER
+        references PUBLISH
+)
+/
+
+INSERT INTO C##AISOFT.BOOK (ISBN, NAME, AUTHOR, PRICE, INVENTORY, CATEGORY_ID, PUBLISH_ID) VALUES ('1001', '처음 배우는 자바', '김영한', 25000, 20, 10, 1);
+INSERT INTO C##AISOFT.BOOK (ISBN, NAME, AUTHOR, PRICE, INVENTORY, CATEGORY_ID, PUBLISH_ID) VALUES ('1002', '스프링부트 완전정복', '박부완', 35000, 30, 10, 2);
+INSERT INTO C##AISOFT.BOOK (ISBN, NAME, AUTHOR, PRICE, INVENTORY, CATEGORY_ID, PUBLISH_ID) VALUES ('1003', '개미', '베르나르베르베르', 20000, 10, 20, 3);

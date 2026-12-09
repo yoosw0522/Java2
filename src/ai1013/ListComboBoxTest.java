@@ -3,17 +3,15 @@ package ai1013;
 import center.CenterFrame;
 
 import javax.swing.*;
+import javax.swing.plaf.SliderUI;
 import java.awt.*;
 
-public class ListComboBoxTest extends JFrame {
-
+public class ListComboBoxTest extends JFrame{
     public ListComboBoxTest() {
         setTitle("문자열 입력 컴포넌트");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLayout(new FlowLayout());
-
-        String[] items = {"강아지", "고양이", "토끼", "미어캣", "고릴라"};
-
+        String[] items = {"강아지", "고양이", "토끼", "미어캣", "코알라"};
         JList list = new JList(items);
         JComboBox comboBox = new JComboBox(items);
 

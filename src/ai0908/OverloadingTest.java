@@ -1,25 +1,25 @@
 package ai0908;
 
-public class OverLoadingTest {
-    public static int calc(int n1, int n2, char operator) {
-        int result = 0;
+public class OverloadingTest {
+    public static int calc(int n1, int n2, char operator){
+        int result =  0;
 
-        switch (operator) {
+        switch (operator){
             case '+': result = n1 + n2;
-                break;
+            break;
             case '-': result = n1 - n2;
-                break;
+            break;
             case '*': result = n1 * n2;
-                break;
+            break;
             case '/': result = n1 / n2;
         }
         return result;
     }
 
-    public static int calc(int n1, int n2, int n3, char operator) {
-        int result = 0;
+    public static int calc(int n1, int n2, int n3, char operator){
+        int result =  0;
 
-        switch (operator) {
+        switch (operator){
             case '+': result = n1 + n2 + n3;
                 break;
             case '-': result = n1 - n2 - n3;

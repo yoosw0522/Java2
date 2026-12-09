@@ -4,7 +4,7 @@ public class VariableTest1 {
     static int a = 100;
     int b = 500;
 
-    static void method1() {
+    static void method1(){
         int a = 300;
         int b = 7000;
         System.out.println("지역 변수 a의 저장된 값: " + a);
@@ -13,7 +13,7 @@ public class VariableTest1 {
         System.out.println("전역 변수 b를 method1()에서 사용하고 싶을 때: " + vt1.b);
     }
 
-    static void method2() {
+    static void method2(){
         a += 20;
         System.out.println("전역 변수(필드) a의 저장된 값: " + a);
     }

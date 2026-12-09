@@ -13,6 +13,7 @@ public class ButtonTest extends JFrame {
         int sh = screenSizeDim.height;
         int w = 500;
         int h = 200;
+
         int x = (sw-w)/2;
         int y = (sh-h)/2;
 
@@ -24,17 +25,16 @@ public class ButtonTest extends JFrame {
         btn.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-                JOptionPane.showMessageDialog(null,"대화상자를 선택하셨네요.");
+                JOptionPane.showMessageDialog(null, "대화상자를 선택하셨네요.");
             }
         });
 
-        setSize(500,200);
-        setLocation(x,y);
+        setSize(w, h);
+        setLocation(x, y);
         setVisible(true);
-
     }
-    public static void main(String[] args) {
 
+    public static void main(String[] args) {
         new ButtonTest();
     }
 }

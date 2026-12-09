@@ -4,7 +4,8 @@ import javax.swing.*;
 import java.awt.*;
 
 public class GraphicPanel extends JPanel {
-    public GraphicPanel() {
+
+    public GraphicPanel(){
         setBackground(Color.WHITE);
     }
 
@@ -15,22 +16,19 @@ public class GraphicPanel extends JPanel {
         g.setColor(Color.GREEN);
         g.drawLine(50, 30, 250, 30);
         g.setFont(new Font("중고딕", Font.BOLD, 30));
-        g.drawString("Hi, everyone", 50, 30);
-        g.drawLine(0, 0, 40, 40);
-        g.setColor(Color.BLUE);
-        g.fillRect(40, 40, 100, 100);
+        g.drawString("Hi everyone",50, 30);
         g.setColor(Color.ORANGE);
-        g.fillRect(250, 40, 200, 150);
-        g.drawRect(250, 250, 200, 200);
+        g.fillRect(30, 50, 200, 250);
+        g.drawRect(250, 50, 200, 200);
         g.setColor(Color.MAGENTA);
-        g.drawOval(250, 40, 200, 150);
-        g.fillOval(250, 250, 200, 200);
-        g.setColor(Color.GRAY);
+        g.drawOval(30, 50, 200, 250);
+        g.fillOval(250, 50, 200, 200);
+        g.setColor(Color.BLUE);
         int[] xPoints = {350, 250, 450};
-        int[] yPoints = {250, 450, 450};
-        g.drawPolygon(xPoints, yPoints, xPoints.length);
+        int[] yPoints = {50, 150, 150};
+        g.fillPolygon(xPoints, yPoints, xPoints.length);
 
-        yPoints = new int[]{450, 250, 250};
-        g.drawPolygon(xPoints, yPoints, xPoints.length);
+        yPoints[0] = 250;
+        g.fillPolygon(xPoints, yPoints, xPoints.length);
     }
 }

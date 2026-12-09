@@ -10,16 +10,15 @@ public class MultiArrayTest2 {
 
         for (int i = 0; i < arr.length; i++) { // 행의 길이 만큼 반복
             for (int j = 0; j < arr[i].length; j++) {// 열의 길이 만큼 반복
-                System.out.print(" - 정수값 입력:");
+                System.out.print(++count + " - 정수값 입력:");
                 arr[i][j] = s.nextInt();
-//                arr[i][j] = ++count;
             }
         }
 
-        System.out.println("<arr[0][0] ~ arr[2][3] 요소에 저장된 값을 출력>");
+        System.out.println("<arr[0][0] ~ arr[1][2] 요소에 저장된 값을 출력>");
 
         for (int i = 0; i < arr.length; i++) { // 행의 길이 만큼 반복
-            for (int j = 0; j < arr[i].length; j++) {//열의 길이 만큼 반복
+            for (int j = 0; j < arr[i].length; j++) {// 열의 길이 만큼 반복
                 System.out.printf("%5d", arr[i][j]);
             }
             System.out.println();

@@ -1,4 +1,3 @@
-
 package ai1027;
 
 import center.SetFrame;
@@ -8,12 +7,11 @@ import javax.swing.*;
 public class NullLayoutTest extends JFrame {
     public NullLayoutTest(){
         setLayout(null);
-
-        //      컴포넌트의 x, y 좌표
+//        컴포넌트의 x, y 좌표
         int[] pointsX = {50, 80, 110};
         int[] pointsY = {50, 80, 110};
 
-        //      컴포넌트의 너비, 높이
+//        컴포넌트의 너비 , 높이
         int btnW = 70, btnH = 60;
 
         for (int i = 0; i < pointsX.length; i++) {

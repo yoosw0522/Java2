@@ -9,10 +9,10 @@ public class VoidTest {
     }
 
     public static void main(String[] args) {
-        String[] imogis = {"❤️","🍕", "💕", "😘", "🤷‍♂️", "👌", "🚀"};
+        String[] imojis = {"💖", "🍕", "💕", "😘", "🤷‍♂️", "👌","🚀"};
 
-        for (int i = 0; i < imogis.length; i++) {
-            printLine(imogis[i], (i+1)*10);
+        for (int i = 0; i < imojis.length; i++) {
+            printLine(imojis[i], (i+1)*10);
         }
     }
 }

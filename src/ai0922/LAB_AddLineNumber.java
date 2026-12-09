@@ -8,24 +8,21 @@ import java.io.IOException;
 public class LAB_AddLineNumber {
     public static void main(String[] args) {
         try {
-            StringBuilder sb = new StringBuilder();
-            BufferedReader br = new BufferedReader(new FileReader("MyData01.txt"));
-            Integer count = 1;
-
+//            File를 읽어오기 위한 입력스트림(InputStream) 생성
+//            BufferedReader br = new BufferedReader(new FileReader("D:/FileIOTest/myData1.txt"));//절대경로
+            BufferedReader br = new BufferedReader(new FileReader("myData1.txt"));//상대경로
             String line = "";
+            int cnt = 1;
 
-            while (true) {
-                sb.append(count.toString() + " : ");
+//            File의 끝까지 File에서 한 줄씩 읽어오기
+            while (true){
                 line = br.readLine();
-                if (line == null) {
+                if (line == null)
                     break;
-                }
-                sb.append(line).append("\n");
-                count++;
+                System.out.println(cnt++ + " : " +line);
             }
 
-            System.out.println(sb);
-
+//            FileInputStream 닫기
             br.close();
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);

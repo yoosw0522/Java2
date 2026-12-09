@@ -1,11 +1,8 @@
 package ai1006;
 
 import center.CenterFrame;
-
 import javax.swing.*;
 import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
 import java.awt.event.ItemEvent;
 import java.awt.event.ItemListener;
 
@@ -15,36 +12,33 @@ public class RadioButtonTest extends JFrame {
     int selectedIndex;
     JRadioButton[] radios;
 
-    public RadioButtonTest() {
-        setTitle("라디오버튼 테스트");  //  super("프레임 제목");
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    public RadioButtonTest(){
+        setTitle("라디오버튼 테스트"); //super("프레임제목");
+        setDefaultCloseOperation(EXIT_ON_CLOSE);
 
-        JPanel panNorth = new JPanel(); //  작은 박스
+        JPanel panNorth = new JPanel();//작은 박스
         String[] entertainers = {"아이브", "리센느", "캣츠아이"};
         radios = new JRadioButton[entertainers.length];
         imageIcons = new ImageIcon[entertainers.length];
         lbl = new JLabel();
         ButtonGroup group = new ButtonGroup();
-
         int i = 0;
-        for (String entertainer : entertainers)
-        //for (JRadioButton radio : radios)
-        {
-            imageIcons[i] = new ImageIcon("imgs/img" + i + ".png");
+        for (String entertainer: entertainers){
+            imageIcons[i] = new ImageIcon("imgs/img"+ i + ".png");
             radios[i] = new JRadioButton(entertainer);
             group.add(radios[i]);
             radios[i].addItemListener(radioListener);
             panNorth.add(radios[i++]);
         }
 
+        radios[0].setSelected(true);
         lbl.setIcon(imageIcons[0]);
         add("North", panNorth);
         add("Center", lbl);
 
-        setLayout(new FlowLayout());
         int w = 500, h = 500;
         int[] location = CenterFrame.getLocation(w, h);
-        setBounds(location[0], location[1], w, h);  //  setLocation(x, y) + setSize(w, h)
+        setBounds(location[0], location[1], w, h);// setLocation(x, y) + setSize(w, h)
         setVisible(true);
     }
 

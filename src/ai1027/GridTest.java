@@ -1,4 +1,3 @@
-
 package ai1027;
 
 import center.CenterFrame2;
@@ -14,8 +13,8 @@ public class GridTest extends JFrame {
 
         setLayout(new GridLayout(rows, cols, 10, 10));
 
-        for (int i = 0; i < rows * cols; i++) {
-            JButton btn = new JButton("버튼 " + (i + 1));
+        for (int i = 0; i < rows * cols ; i++) {
+            JButton btn = new JButton("버튼 " + (i+1));
             add(btn);
         }
 

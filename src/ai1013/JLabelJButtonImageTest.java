@@ -7,10 +7,8 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
 public class JLabelJButtonImageTest extends JFrame {
-
     ImageIcon lblIcon = new ImageIcon("imgs/dog2.jpg");
     JLabel lbl = new JLabel();
-
     boolean flag = true;
 
     public JLabelJButtonImageTest() {
@@ -33,10 +31,10 @@ public class JLabelJButtonImageTest extends JFrame {
     ActionListener btnListener = new ActionListener() {
         @Override
         public void actionPerformed(ActionEvent e) {
-            if (flag) {
+            if (flag){
                 lbl.setIcon(lblIcon);
                 flag = false;
-            } else {
+            }else{
                 lbl.setIcon(new ImageIcon());
                 flag = true;
             }

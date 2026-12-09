@@ -9,7 +9,7 @@ public class DeepCopyArray {
         String[] newArr = foodArr.clone();
 
         foodArr[1] = "한우구이";
-        newArr[2] = "옥수수쏨땅";
+        newArr[2] = "옥수수쏨땀";
 
         System.out.println("원본배열: " + Arrays.toString(foodArr));
         System.out.println("복제배열: " + Arrays.toString(newArr));

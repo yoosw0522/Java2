@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="@localhost" uuid="75437b2e-fe9b-4eb3-bd20-b9efdb0555fc">
+    <data-source source="LOCAL" name="@localhost" uuid="39e2df1f-b3e6-4324-a078-b21d10fd5c18">
       <driver-ref>oracle.19</driver-ref>
       <synchronize>true</synchronize>
       <auto-commit>false</auto-commit>

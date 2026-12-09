@@ -3,8 +3,8 @@ package ai0915;
 import java.util.Scanner;
 
 public class PasswordGenerator {
-    // 비밀번호의 문자의 개수는 8개 이상
-    // 한글 또는 영문만 사용하고 숫자나 기호는 사용하지 못함
+// 비밀번호의 문자의 개수는 8개 이상
+// 한글 또는 영문만 사용하고 숫자나 기호는 사용하지 못함
 
     public static boolean checkPassword(String password){
 
@@ -13,9 +13,9 @@ public class PasswordGenerator {
             return false;
         }
 
+
         for (int i = 0; i < password.length(); i++){
             char c = password.charAt(i);
-
             if (!Character.isAlphabetic(c)){
                 System.out.println("비밀번호에는 한글 또는 영문만 사용가능합니다.");
                 return false;
@@ -31,8 +31,8 @@ public class PasswordGenerator {
         String password = s.nextLine();
 
         if (checkPassword(password)){
-            System.out.println("비밀번호 규칙에 잘 맞습니다.");
-        } else {
+            System.out.println("OK~ 비밀번호 규칙에 잘 맞습니다.");
+        }else {
             System.out.println("!!! 비밀번호 규칙에 어긋납니다.");
         }
 

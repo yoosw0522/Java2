@@ -15,20 +15,20 @@ public class LottoGenerator {
         int[] lottoArr = {};
         int number = 0;
 
-        System.out.println("========== Lotto 추첨을 시작하겠습니다. ==========");
+        System.out.println("=========== Lotto 추첨을 시작하겠습니다. ===========");
 
         my_loop:
         while (true){
             number = lottoNumber();
 
-            for (int num : lottoArr){
+            for (int num: lottoArr){
                 if (number == num){
                     continue my_loop;
                 }
             }
 
             lottoArr = Arrays.copyOf(lottoArr, lottoArr.length + 1);
-            lottoArr[lottoArr.length - 1] = number;
+            lottoArr[lottoArr.length -1 ] = number;
 
             if (lottoArr.length == 6)
                 break;

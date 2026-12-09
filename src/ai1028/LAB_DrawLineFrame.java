@@ -1,5 +1,6 @@
 package ai1028;
 
+import ai0929.gui.SecondFrame;
 import center.SetFrame;
 
 import javax.swing.*;
@@ -7,7 +8,7 @@ import javax.swing.*;
 public class LAB_DrawLineFrame extends JFrame {
     LAB_ColorPaper colorPaper;
 
-    public LAB_DrawLineFrame() {
+    public LAB_DrawLineFrame(){
         colorPaper = new LAB_ColorPaper();
         add(colorPaper);
 

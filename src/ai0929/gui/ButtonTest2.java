@@ -6,32 +6,26 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
 public class ButtonTest2 extends JFrame {
-
-    public ButtonTest2() {
-
+    public ButtonTest2(){
         int w = 500;
         int h = 200;
 
-        // CenterFrame에서 Dimension 타입으로 중앙 좌표 받기
-        Dimension location = CenterFrame.getLocation(w, h);
-
-        int x = location.width;
-        int y = location.height;
+//        Dimension locationDim = CenterFrame.getLocation(w, h);
+//        int x = locationDim.width;//정가운데로 표시되는 x좌표값
+//        int y = locationDim.height;//정가운데로 표시되는 y좌표값
+        int[] location = CenterFrame.getLocation(w, h);
+        int x = location[0];
+        int y = location[1];
 
         setLayout(new FlowLayout());
         setTitle("Button 컴포넌트");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
-
         JButton btn = new JButton("메시지 대화상자 보이기");
         add(btn);
-
         btn.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-                JOptionPane.showMessageDialog(
-                        null,
-                        "대화상자를 선택하셨네요."
-                );
+                JOptionPane.showMessageDialog(null, "대화상자를 선택하셨네요.");
             }
         });
 

@@ -8,9 +8,17 @@ import java.awt.event.MouseListener;
 
 public class LAB_ColorPaper extends JPanel {
     int x1, y1, x2, y2;
-    public LAB_ColorPaper() {
+
+    public LAB_ColorPaper(){
         setBackground(Color.YELLOW);
         addMouseListener(panelListener);
+    }
+
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+        g.setColor(Color.MAGENTA);
+        g.drawLine(x1, y1, x2, y2);
     }
 
     MouseListener panelListener = new MouseAdapter() {
@@ -27,11 +35,4 @@ public class LAB_ColorPaper extends JPanel {
             repaint();
         }
     };
-
-    @Override
-    protected void paintComponent(Graphics g) {
-//        super.paintComponent(g);
-        g.setColor(Color.MAGENTA);
-        g.drawLine(x1, y1, x2, y2);
-    }
 }

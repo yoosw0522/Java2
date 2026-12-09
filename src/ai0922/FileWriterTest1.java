@@ -2,24 +2,27 @@ package ai0922;
 
 import java.io.FileWriter;
 import java.io.IOException;
+import java.util.Scanner;
 
 public class FileWriterTest1 {
     public static void main(String[] args) {
         try {
-            FileWriter fw = new FileWriter("MyData1.txt");
+            Scanner s = new Scanner(System.in);
+            FileWriter fw = new FileWriter("myData2.txt");
             String line = "";
 
-            line = "오늘은 추석 연휴가 시작되는 전전날입니다.";
-            fw.write(line + "\n");
+            while (true){
+                if(line.equals("exit"))
+                    break;
 
-            line = "내일은 추석 연휴가 시작되는 전날입니다.";
-            fw.write(line + "\n");
-
-            line = "모레는 추석 연휴가 시작되는 날입니다!";
-            fw.write(line + "\n");
+                System.out.print("파일에 저장할 1줄 내용 입력(종료: exit):");
+                line = s.nextLine();
+                fw.write(line + "\n");
+            }
 
             fw.close();
-            System.out.println("myData2.txt에 내용이 저장되었습니다.");
+            System.out.println("myData2.txt에 내용 저장 완료");
+            s.close();
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
